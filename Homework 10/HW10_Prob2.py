@@ -76,7 +76,7 @@ def prob2():
         
     plt.bar(states, fracs, width = 0.8, edgecolor = "firebrick", facecolor = "lightsalmon", label = "Simulation")
     plt.bar(states, poissons, width = 0.5, edgecolor = "darkkhaki", facecolor = "lightgoldenrodyellow", label = "Poisson(4)")
-    plt.plot(np.argmax(diffs+0.1), poissons(np.argmax(diffs)), '*', ms = 5, color = "lightseagreen", label = f"Difference = {np.max(diffs):.3f}") 
+    plt.plot(np.argmax(diffs+0.1), poissons[np.argmax(diffs)], '*', ms = 5, color = "lightseagreen", label = f"Difference = {np.max(diffs):.3f}") 
     plt.xlabel("States")
     plt.ylabel("Fraction of Time Spent")
     plt.title("Simulation vs Long Run Probabilities.")
